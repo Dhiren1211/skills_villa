@@ -1,0 +1,48 @@
+{
+  "name": "testing-strategy",
+  "title": "Testing Strategy",
+  "version": "1.0.0",
+  "category": "development",
+  "phase": "validation",
+  "source": "skillsvilla",
+  "tags": [
+    "testing",
+    "unit tests",
+    "integration tests",
+    "end to end",
+    "e2e",
+    "test plan",
+    "qa",
+    "tdd",
+    "regression"
+  ],
+  "triggers": [
+    "write tests",
+    "test plan",
+    "testing strategy",
+    "unit tests",
+    "e2e tests",
+    "test coverage",
+    "qa the app"
+  ],
+  "capabilities": [
+    "derive a risk-based test plan from requirements",
+    "write unit, integration and end-to-end tests",
+    "test critical user journeys",
+    "run tests and report results honestly"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "requirements?",
+    "frontend-code?",
+    "backend-code?"
+  ],
+  "outputs": [
+    "test-suite",
+    "test-report"
+  ],
+  "parallel_safe": true
+}

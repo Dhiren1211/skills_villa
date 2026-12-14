@@ -1,0 +1,44 @@
+{
+  "name": "on-page-seo",
+  "title": "On-Page SEO",
+  "version": "1.0.0",
+  "category": "seo",
+  "phase": "optimization",
+  "source": "skillsvilla",
+  "tags": [
+    "on-page seo",
+    "title tags",
+    "meta descriptions",
+    "headings",
+    "internal linking",
+    "content optimization",
+    "seo"
+  ],
+  "triggers": [
+    "on-page seo",
+    "optimize the page for seo",
+    "title tags",
+    "meta description",
+    "internal linking",
+    "improve rankings"
+  ],
+  "capabilities": [
+    "optimize titles, meta descriptions and headings",
+    "align page content with search intent",
+    "improve internal linking and anchor text",
+    "add structured data opportunities"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "keyword-map?",
+    "frontend-code?",
+    "copy?"
+  ],
+  "outputs": [
+    "onpage-recommendations"
+  ],
+  "parallel_safe": true
+}

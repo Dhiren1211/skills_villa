@@ -1,0 +1,69 @@
+{
+  "id": "product-launch",
+  "name": "Product launch campaign",
+  "description": "Go-to-market and launch campaigns for products and features: audience, positioning, copy, search presence and growth.",
+  "triggers": [
+    "launch|go to market|gtm|promote|market + campaign|product|saas|app|feature|startup|plan",
+    "marketing campaign|launch campaign|marketing plan|marketing strategy"
+  ],
+  "exclusive": true,
+  "suppresses": [],
+  "phases": [
+    {
+      "name": "Research",
+      "steps": [
+        {
+          "skill": "audience-research",
+          "required": true,
+          "reason": "Know exactly who the launch is for and their words."
+        }
+      ]
+    },
+    {
+      "name": "Strategy",
+      "steps": [
+        {
+          "skill": "marketing-strategy",
+          "required": true,
+          "reason": "Positioning, messaging, channels, calendar and KPIs."
+        }
+      ]
+    },
+    {
+      "name": "Assets",
+      "steps": [
+        {
+          "skill": "keyword-research",
+          "required": true,
+          "reason": "Launch pages and content should target real search demand."
+        },
+        {
+          "skill": "copywriting",
+          "required": true,
+          "reason": "Landing page, emails and posts for the campaign."
+        },
+        {
+          "skill": "seo-content",
+          "required": false,
+          "when": [
+            "blog",
+            "content",
+            "articles",
+            "organic"
+          ],
+          "reason": "Supporting articles for organic reach."
+        }
+      ]
+    },
+    {
+      "name": "Growth",
+      "steps": [
+        {
+          "skill": "growth-marketing",
+          "required": true,
+          "reason": "Post-launch experiments, funnel metrics and decision rules."
+        }
+      ]
+    }
+  ]
+}

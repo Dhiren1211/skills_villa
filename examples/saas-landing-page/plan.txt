@@ -1,0 +1,55 @@
+Request: Build a SaaS landing page with strong copy and good SEO
+Mode: composed
+Workflows: website-development (trigger "build|create|make|develop|design|launch|code + website|landing page|homepage|marketing site|web page|webpage|site")
+
+Selected skills:
+  - ui-ux-design [design, Design] score 9.91
+      why: website-development / Design: Page structure, sections, hierarchy and responsive behaviour.
+      read: <home>/skills/design/ui-ux-design/SKILL.md
+      not installed in any agent; readable from SkillsVilla home
+  - copywriting [marketing, Design] score 11.3
+      why: website-development / Design: Marketing pages live or die by their copy.
+      read: <home>/skills/marketing/copywriting/SKILL.md
+      not installed in any agent; readable from SkillsVilla home
+  - frontend-development [development, Development] score 7.51
+      why: website-development / Development: Implement the pages.
+      read: <home>/skills/development/frontend-development/SKILL.md
+      not installed in any agent; readable from SkillsVilla home
+  - accessibility [design, Optimization] 
+      why: website-development / Optimization: Public websites must be usable by everyone (WCAG 2.2 AA).
+      read: <home>/skills/design/accessibility/SKILL.md
+      not installed in any agent; readable from SkillsVilla home
+  - technical-seo [seo, Optimization] score 6.43
+      why: website-development / Optimization: Public pages should be crawlable, indexable and fast.
+      read: <home>/skills/seo/technical-seo/SKILL.md
+      not installed in any agent; readable from SkillsVilla home
+  - on-page-seo [seo, Optimization] score 8.29
+      why: website-development / Optimization: Titles, headings and content aligned with target queries.
+      read: <home>/skills/seo/on-page-seo/SKILL.md
+      not installed in any agent; readable from SkillsVilla home
+  - testing-strategy [development, Validation] 
+      why: website-development / Validation: Verify forms, links and critical paths before launch.
+      read: <home>/skills/development/testing-strategy/SKILL.md
+      not installed in any agent; readable from SkillsVilla home
+
+Execution order:
+  1. ui-ux-design, copywriting   (independent: may run in parallel if the host supports it)
+  2. frontend-development
+  3. accessibility, technical-seo, on-page-seo, testing-strategy   (independent: may run in parallel if the host supports it)
+
+Handoffs:
+  - ui-ux-design -> frontend-development: ux-spec
+  - copywriting -> frontend-development: copy
+  - ui-ux-design -> accessibility: ux-spec
+  - frontend-development -> accessibility: frontend-code
+  - frontend-development -> technical-seo: frontend-code
+  - frontend-development -> on-page-seo: frontend-code
+  - copywriting -> on-page-seo: copy
+  - frontend-development -> testing-strategy: frontend-code
+
+Coverage: 80% (uncovered: strong)
+
+Next steps:
+  - Read the full SKILL.md of each selected skill (readable_path) before executing it; do not act on names alone.
+  - Execute stages in order; pass each handoff artifact to the next skill.
+  - Validate against each skill's Quality Checklist (`skillsvilla checklist <id>`).

@@ -1,0 +1,156 @@
+{
+  "id": "website-development",
+  "name": "Website development",
+  "description": "Marketing sites, landing pages, homepages and content websites: from copy and design to a fast, accessible, search-ready implementation.",
+  "triggers": [
+    "build|create|make|develop|design|launch|code + website|landing page|homepage|marketing site|web page|webpage|site"
+  ],
+  "suppresses": [],
+  "phases": [
+    {
+      "name": "Planning",
+      "steps": [
+        {
+          "skill": "product-planning",
+          "required": false,
+          "when": [
+            "new product",
+            "startup",
+            "mvp",
+            "scratch"
+          ],
+          "reason": "Define audience, goals and page scope when the product itself is new."
+        }
+      ]
+    },
+    {
+      "name": "Design",
+      "steps": [
+        {
+          "skill": "ui-ux-design",
+          "required": true,
+          "reason": "Page structure, sections, hierarchy and responsive behaviour."
+        },
+        {
+          "skill": "design-system",
+          "required": false,
+          "when": [
+            "premium",
+            "brand",
+            "design system",
+            "polished",
+            "consistent",
+            "multiple pages",
+            "style guide"
+          ],
+          "reason": "Consistent visual language when quality or brand consistency is explicit."
+        },
+        {
+          "skill": "copywriting",
+          "required": false,
+          "when": [
+            "landing page",
+            "homepage",
+            "marketing site",
+            "saas",
+            "launch",
+            "conversion",
+            "copy",
+            "sales page"
+          ],
+          "reason": "Marketing pages live or die by their copy."
+        }
+      ]
+    },
+    {
+      "name": "Development",
+      "steps": [
+        {
+          "skill": "frontend-development",
+          "required": true,
+          "reason": "Implement the pages."
+        },
+        {
+          "skill": "backend-development",
+          "required": false,
+          "when": [
+            "payment",
+            "checkout",
+            "login",
+            "account",
+            "ecommerce",
+            "store",
+            "cms",
+            "database",
+            "booking"
+          ],
+          "reason": "Forms, accounts, payments or dynamic data need server logic."
+        }
+      ]
+    },
+    {
+      "name": "Optimization",
+      "steps": [
+        {
+          "skill": "accessibility",
+          "required": true,
+          "reason": "Public websites must be usable by everyone (WCAG 2.2 AA)."
+        },
+        {
+          "skill": "technical-seo",
+          "required": false,
+          "when": [
+            "seo",
+            "search",
+            "organic",
+            "google",
+            "rank",
+            "landing page",
+            "marketing site",
+            "saas",
+            "ecommerce",
+            "blog"
+          ],
+          "reason": "Public pages should be crawlable, indexable and fast."
+        },
+        {
+          "skill": "on-page-seo",
+          "required": false,
+          "when": [
+            "seo",
+            "search",
+            "organic",
+            "rank",
+            "landing page",
+            "marketing site",
+            "saas"
+          ],
+          "reason": "Titles, headings and content aligned with target queries."
+        }
+      ]
+    },
+    {
+      "name": "Validation",
+      "steps": [
+        {
+          "skill": "testing-strategy",
+          "required": true,
+          "reason": "Verify forms, links and critical paths before launch."
+        },
+        {
+          "skill": "security-review",
+          "required": false,
+          "when": [
+            "payment",
+            "checkout",
+            "login",
+            "account",
+            "ecommerce",
+            "personal data"
+          ],
+          "reason": "Payments, accounts and personal data need a security pass."
+        }
+      ]
+    }
+  ]
+}

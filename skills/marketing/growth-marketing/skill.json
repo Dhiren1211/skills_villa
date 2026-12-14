@@ -1,0 +1,46 @@
+{
+  "name": "growth-marketing",
+  "title": "Growth Marketing",
+  "version": "1.0.0",
+  "category": "marketing",
+  "phase": "strategy",
+  "source": "skillsvilla",
+  "tags": [
+    "growth",
+    "acquisition",
+    "activation",
+    "retention",
+    "referral",
+    "experiments",
+    "funnel",
+    "conversion rate",
+    "analytics"
+  ],
+  "triggers": [
+    "growth marketing",
+    "growth experiments",
+    "acquisition channels",
+    "improve conversion",
+    "funnel",
+    "referral program",
+    "activation"
+  ],
+  "capabilities": [
+    "map the acquisition-to-retention funnel",
+    "design prioritized growth experiments (ICE)",
+    "define metrics and tracking",
+    "plan referral, lifecycle and onboarding loops"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "marketing-plan?",
+    "audience-profile?"
+  ],
+  "outputs": [
+    "growth-experiments"
+  ],
+  "parallel_safe": true
+}

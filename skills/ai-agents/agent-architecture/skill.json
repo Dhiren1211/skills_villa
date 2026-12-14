@@ -1,0 +1,43 @@
+{
+  "name": "agent-architecture",
+  "title": "Agent Architecture",
+  "version": "1.0.0",
+  "category": "ai-agents",
+  "phase": "design",
+  "source": "skillsvilla",
+  "tags": [
+    "ai agent",
+    "autonomous agent",
+    "agent loop",
+    "llm",
+    "multi-agent",
+    "planning",
+    "orchestration",
+    "guardrails"
+  ],
+  "triggers": [
+    "build an ai agent",
+    "agent architecture",
+    "autonomous agent",
+    "multi-agent system",
+    "agent loop",
+    "design an agent"
+  ],
+  "capabilities": [
+    "choose between workflow and autonomous agent designs",
+    "define the agent loop, stop conditions and budgets",
+    "split responsibilities across agents",
+    "design guardrails, human approval and observability"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "requirements?"
+  ],
+  "outputs": [
+    "agent-design"
+  ],
+  "parallel_safe": true
+}

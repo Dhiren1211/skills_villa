@@ -1,0 +1,51 @@
+{
+  "name": "product-planning",
+  "title": "Product Planning",
+  "version": "1.0.0",
+  "category": "development",
+  "phase": "planning",
+  "source": "skillsvilla",
+  "tags": [
+    "product requirements",
+    "prd",
+    "mvp",
+    "scope",
+    "user stories",
+    "roadmap",
+    "product management"
+  ],
+  "triggers": [
+    "write a prd",
+    "product requirements",
+    "plan the mvp",
+    "define the scope",
+    "user stories",
+    "plan a product",
+    "feature spec"
+  ],
+  "capabilities": [
+    "clarify the problem and target users",
+    "define MVP scope and non-goals",
+    "write user stories with acceptance criteria",
+    "prioritize features (MoSCoW)",
+    "identify risks and open questions"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [
+    {
+      "skill": "testing-strategy",
+      "topic": "MVP speed versus test depth",
+      "resolution": "Risk-based testing: full automated coverage for the critical path and data integrity, lighter coverage elsewhere; record deferred tests as known debt."
+    }
+  ],
+  "tools_required": [],
+  "inputs": [
+    "product-brief?"
+  ],
+  "outputs": [
+    "requirements",
+    "user-stories"
+  ],
+  "parallel_safe": true
+}

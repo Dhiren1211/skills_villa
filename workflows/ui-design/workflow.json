@@ -1,0 +1,48 @@
+{
+  "id": "ui-design",
+  "name": "UI design",
+  "description": "Designing interfaces without (or before) implementing them: dashboards, app screens, flows, redesigns.",
+  "triggers": [
+    "design|redesign|mockup|wireframe + dashboard|interface|ui|screen|app|component|form|layout|onboarding|flow|admin panel"
+  ],
+  "suppresses": [],
+  "phases": [
+    {
+      "name": "Design",
+      "steps": [
+        {
+          "skill": "ui-ux-design",
+          "required": true,
+          "reason": "Flows, layout, hierarchy and states."
+        },
+        {
+          "skill": "design-system",
+          "required": false,
+          "when": [
+            "premium",
+            "polished",
+            "beautiful",
+            "modern",
+            "brand",
+            "design system",
+            "consistent",
+            "saas",
+            "dark mode",
+            "style guide"
+          ],
+          "reason": "Premium or consistent visual language needs tokens and component specs."
+        }
+      ]
+    },
+    {
+      "name": "Validation",
+      "steps": [
+        {
+          "skill": "accessibility",
+          "required": true,
+          "reason": "Every interface design is reviewed for accessibility."
+        }
+      ]
+    }
+  ]
+}

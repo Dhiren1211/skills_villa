@@ -1,0 +1,45 @@
+{
+  "name": "database-design",
+  "title": "Database Design",
+  "version": "1.0.0",
+  "category": "development",
+  "phase": "development",
+  "source": "skillsvilla",
+  "tags": [
+    "database",
+    "schema",
+    "sql",
+    "postgres",
+    "data model",
+    "migrations",
+    "indexes",
+    "normalization",
+    "erd"
+  ],
+  "triggers": [
+    "design the database",
+    "database schema",
+    "data model",
+    "sql schema",
+    "migrations",
+    "entity relationship"
+  ],
+  "capabilities": [
+    "model entities, relationships and constraints",
+    "choose relational versus document storage",
+    "design indexes for real query patterns",
+    "write reversible migrations",
+    "plan data integrity and retention"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "requirements?"
+  ],
+  "outputs": [
+    "data-model"
+  ],
+  "parallel_safe": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "bad-metadata",
+  "version": "one",
+  "category": "not-a-category",
+  "phase": "lunch",
+  "tags": "should-be-an-array",
+  "triggers": [],
+  "capabilities": ["x"],
+  "depends_on": ["no-such-skill"],
+  "inputs": ["Not Kebab"],
+  "conflicts": [{ "skill": "ui-ux-design" }]
+}

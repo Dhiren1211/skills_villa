@@ -1,0 +1,20 @@
+{
+  "$comment": "Skill categories. Add a category here before using it in skill.json or sources.json. Categories are open-ended: the router never hardcodes them.",
+  "categories": [
+    { "id": "orchestration", "name": "Orchestration", "description": "SkillsVilla core: routing, composition and skill generation." },
+    { "id": "design", "name": "Design", "description": "UI/UX, design systems, accessibility, visual and brand design, diagrams." },
+    { "id": "development", "name": "Software Development", "description": "Product planning, frontend, backend, APIs, databases, testing and engineering workflow." },
+    { "id": "ai-agents", "name": "AI Agents", "description": "Agent architecture, tool calling, memory, MCP, RAG and evaluation." },
+    { "id": "seo", "name": "SEO", "description": "Technical SEO, on-page optimization, keyword research and search content." },
+    { "id": "research", "name": "Research", "description": "Research planning, web discovery, source verification and synthesis; codebase understanding." },
+    { "id": "marketing", "name": "Marketing", "description": "Strategy, audience research, copywriting, growth and launches." },
+    { "id": "security", "name": "Security", "description": "Application security review, threat modeling and safe operations." },
+    { "id": "productivity", "name": "Productivity", "description": "Agent workflow methods, planning frameworks, memory, token and context optimization." },
+    { "id": "writing", "name": "Writing", "description": "Editing, tone, readability and document authoring." },
+    { "id": "video", "name": "Video", "description": "Programmatic and agentic video production." },
+    { "id": "presentation", "name": "Presentations", "description": "Slide decks and presentation generation." },
+    { "id": "business", "name": "Business", "description": "Business strategy, operations and career tooling." },
+    { "id": "data-science", "name": "Data Science", "description": "Data analysis, visualization and modeling." },
+    { "id": "automation", "name": "Automation", "description": "Workflow automation, scripting and integrations." }
+  ]
+}

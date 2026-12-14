@@ -1,0 +1,140 @@
+{
+  "id": "full-stack-application",
+  "name": "Full-stack application",
+  "description": "Web applications with users, data and business logic (task managers, CRMs, booking systems, internal tools, e-commerce): plan, design, build and test end to end.",
+  "triggers": [
+    "build|create|make|develop|code|implement + app|application|web app|webapp|platform|portal|crm|software|management system|internal tool|fullstack|backend",
+    "build|develop + saas + app|application|platform|product|tool",
+    "build|create|make|develop|launch + ecommerce|online store|marketplace|shop"
+  ],
+  "suppresses": [],
+  "phases": [
+    {
+      "name": "Planning",
+      "steps": [
+        {
+          "skill": "product-planning",
+          "required": true,
+          "reason": "Scope the MVP, users and acceptance criteria before building."
+        },
+        {
+          "skill": "database-design",
+          "required": true,
+          "reason": "Applications persist data; model it with constraints and indexes."
+        },
+        {
+          "skill": "api-design",
+          "required": false,
+          "when": [
+            "api",
+            "mobile app",
+            "third-party integration",
+            "public api",
+            "webhook",
+            "partners",
+            "separate clients"
+          ],
+          "reason": "A contract is needed when there are external consumers or separate clients."
+        }
+      ]
+    },
+    {
+      "name": "Design",
+      "steps": [
+        {
+          "skill": "ui-ux-design",
+          "required": true,
+          "reason": "Flows and screens for the core tasks."
+        },
+        {
+          "skill": "design-system",
+          "required": false,
+          "when": [
+            "premium",
+            "brand",
+            "design system",
+            "polished",
+            "beautiful",
+            "consistent"
+          ],
+          "reason": "A token system when polish or brand consistency is requested."
+        }
+      ]
+    },
+    {
+      "name": "Development",
+      "steps": [
+        {
+          "skill": "backend-development",
+          "required": true,
+          "reason": "Business logic, persistence, auth."
+        },
+        {
+          "skill": "frontend-development",
+          "required": true,
+          "reason": "The user interface."
+        }
+      ]
+    },
+    {
+      "name": "Optimization",
+      "steps": [
+        {
+          "skill": "accessibility",
+          "required": false,
+          "when": [
+            "accessible",
+            "accessibility",
+            "wcag",
+            "a11y",
+            "public sector",
+            "government"
+          ],
+          "reason": "Explicit accessibility requirement or public-sector/consumer audience."
+        },
+        {
+          "skill": "technical-seo",
+          "required": false,
+          "when": [
+            "seo",
+            "search",
+            "organic",
+            "ecommerce",
+            "online store",
+            "marketplace"
+          ],
+          "reason": "Public, indexable pages (stores, marketplaces, marketing pages)."
+        }
+      ]
+    },
+    {
+      "name": "Validation",
+      "steps": [
+        {
+          "skill": "testing-strategy",
+          "required": true,
+          "reason": "Risk-based tests for the critical paths."
+        },
+        {
+          "skill": "security-review",
+          "required": false,
+          "when": [
+            "payment",
+            "checkout",
+            "stripe",
+            "login",
+            "authentication",
+            "auth",
+            "personal data",
+            "pii",
+            "multi-tenant",
+            "ecommerce",
+            "medical",
+            "financial"
+          ],
+          "reason": "Payments, authentication, personal data or multi-tenant data need a security review."
+        }
+      ]
+    }
+  ]
+}

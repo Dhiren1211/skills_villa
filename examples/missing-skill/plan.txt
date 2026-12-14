@@ -1,0 +1,19 @@
+Request: Build a WebGPU shader pipeline for particle effects
+Mode: missing
+
+Coverage: 0% (uncovered: webgpu, shader, pipeline, particle, effect)
+MISSING EXPERTISE: the catalog does not cover this request well.
+External candidates (third-party, NOT installed by SkillsVilla):
+  - openmontage:threejs-shaders (AGPL-3.0) https://github.com/OpenMontageInc/OpenMontage
+      not installed: requires user authorization to install
+  - openmontage:threejs-postprocessing (AGPL-3.0) https://github.com/OpenMontageInc/OpenMontage
+      not installed: requires user authorization to install
+  - openmontage:canvas-procedural-animation (AGPL-3.0) https://github.com/OpenMontageInc/OpenMontage
+      not installed: requires user authorization to install
+  - anthropic-skills:algorithmic-art (Apache-2.0 (per-skill LICENSE.txt; doc-coauthoring has none)) https://github.com/anthropics/skills
+      not installed: requires user authorization to install
+
+Next steps:
+  - No catalog skill covers: webgpu, shader, pipeline, particle, effect. Say so explicitly; do not claim a skill was used.
+  - External candidates exist but are not installed; ask the user before installing anything.
+  - Offer to create a specialized skill with skillsvilla-skill-generator, or proceed with general knowledge and label it as such.

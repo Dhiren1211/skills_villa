@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+# local upstream clones used by `skillsvilla index-upstream`
+.upstream/
+# test scratch output
+tests/.tmp/

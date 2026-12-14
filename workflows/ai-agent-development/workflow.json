@@ -1,0 +1,108 @@
+{
+  "id": "ai-agent-development",
+  "name": "AI agent development",
+  "description": "Agents and LLM applications with tools, memory, retrieval and evaluation.",
+  "triggers": [
+    "build|create|make|develop|design|implement + agent|ai assistant|assistant|chatbot|copilot|multi-agent|llm app",
+    "mcp server",
+    "rag + build|create|implement|develop"
+  ],
+  "suppresses": [
+    "full-stack-application",
+    "website-development",
+    "ui-design"
+  ],
+  "phases": [
+    {
+      "name": "Architecture",
+      "steps": [
+        {
+          "skill": "agent-architecture",
+          "required": true,
+          "reason": "Choose the simplest viable agent pattern, loop, budgets and guardrails."
+        }
+      ]
+    },
+    {
+      "name": "Capabilities",
+      "steps": [
+        {
+          "skill": "tool-calling",
+          "required": false,
+          "when": [
+            "tool",
+            "tools",
+            "api",
+            "function calling",
+            "actions",
+            "integration",
+            "external"
+          ],
+          "reason": "The agent acts through tools."
+        },
+        {
+          "skill": "agent-memory",
+          "required": false,
+          "when": [
+            "memory",
+            "remember",
+            "persistent",
+            "long-term",
+            "context",
+            "history"
+          ],
+          "reason": "Memory across steps or sessions."
+        },
+        {
+          "skill": "rag-implementation",
+          "required": false,
+          "when": [
+            "rag",
+            "retrieval",
+            "knowledge base",
+            "documents",
+            "docs",
+            "pdf",
+            "semantic search"
+          ],
+          "reason": "Grounded answers from documents."
+        },
+        {
+          "skill": "mcp-server-development",
+          "required": false,
+          "when": [
+            "mcp",
+            "model context protocol",
+            "external tools",
+            "external systems",
+            "integrations"
+          ],
+          "reason": "Expose tools through the Model Context Protocol for interoperability."
+        }
+      ]
+    },
+    {
+      "name": "Validation",
+      "steps": [
+        {
+          "skill": "agent-evaluation",
+          "required": true,
+          "reason": "Agents need evals before anyone can trust changes."
+        },
+        {
+          "skill": "security-review",
+          "required": false,
+          "when": [
+            "payment",
+            "send email",
+            "production",
+            "customer data",
+            "personal data",
+            "financial"
+          ],
+          "reason": "Agents with side effects or sensitive data need a security review."
+        }
+      ]
+    }
+  ]
+}

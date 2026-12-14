@@ -1,0 +1,12 @@
+{
+  "name": "skillsvilla",
+  "description": "SkillsVilla: one home for every AI skill, one intelligence layer to use them all.",
+  "owner": { "name": "SkillsVilla contributors" },
+  "plugins": [
+    {
+      "name": "skillsvilla",
+      "source": "./",
+      "description": "Orchestrator and skill generator for SkillsVilla's skill catalog."
+    }
+  ]
+}

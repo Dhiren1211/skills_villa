@@ -1,0 +1,52 @@
+{
+  "name": "frontend-development",
+  "title": "Frontend Development",
+  "version": "1.0.0",
+  "category": "development",
+  "phase": "development",
+  "source": "skillsvilla",
+  "tags": [
+    "frontend",
+    "react",
+    "html",
+    "css",
+    "javascript",
+    "typescript",
+    "responsive",
+    "web ui",
+    "components",
+    "landing page",
+    "single page app"
+  ],
+  "triggers": [
+    "build the frontend",
+    "implement the ui",
+    "react component",
+    "responsive layout",
+    "build a landing page",
+    "frontend code",
+    "web page"
+  ],
+  "capabilities": [
+    "implement responsive UIs from a UX spec",
+    "build accessible, typed components",
+    "manage client state and data fetching",
+    "optimize Core Web Vitals",
+    "integrate with backend APIs"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "ux-spec?",
+    "design-tokens?",
+    "component-specs?",
+    "api-contract?",
+    "copy?"
+  ],
+  "outputs": [
+    "frontend-code"
+  ],
+  "parallel_safe": true
+}

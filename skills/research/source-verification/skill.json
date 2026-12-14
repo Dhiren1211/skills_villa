@@ -1,0 +1,40 @@
+{
+  "name": "source-verification",
+  "title": "Source Verification",
+  "version": "1.0.0",
+  "category": "research",
+  "phase": "validation",
+  "source": "skillsvilla",
+  "tags": [
+    "fact checking",
+    "source credibility",
+    "verification",
+    "misinformation",
+    "citations",
+    "evidence"
+  ],
+  "triggers": [
+    "fact check",
+    "verify sources",
+    "is this true",
+    "check the claims",
+    "source credibility"
+  ],
+  "capabilities": [
+    "assess source credibility and independence",
+    "trace claims to primary evidence",
+    "cross-check facts, dates and figures",
+    "flag conflicting or unverified claims"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "source-list"
+  ],
+  "outputs": [
+    "verified-sources"
+  ],
+  "parallel_safe": true
+}

@@ -1,0 +1,42 @@
+{
+  "name": "audience-research",
+  "title": "Audience Research",
+  "version": "1.0.0",
+  "category": "marketing",
+  "phase": "research",
+  "source": "skillsvilla",
+  "tags": [
+    "audience",
+    "ideal customer profile",
+    "icp",
+    "personas",
+    "jobs to be done",
+    "customer research",
+    "market research"
+  ],
+  "triggers": [
+    "audience research",
+    "target audience",
+    "ideal customer profile",
+    "buyer persona",
+    "who is our customer",
+    "customer interviews"
+  ],
+  "capabilities": [
+    "define the ideal customer profile",
+    "map jobs, pains and buying triggers",
+    "mine reviews and communities for voice-of-customer language",
+    "segment audiences by need"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "product-brief?"
+  ],
+  "outputs": [
+    "audience-profile"
+  ],
+  "parallel_safe": true
+}

@@ -1,0 +1,46 @@
+{
+  "name": "accessibility",
+  "title": "Accessibility",
+  "version": "1.0.0",
+  "category": "design",
+  "phase": "validation",
+  "source": "skillsvilla",
+  "tags": [
+    "accessibility",
+    "wcag",
+    "a11y",
+    "screen reader",
+    "keyboard navigation",
+    "color contrast",
+    "aria",
+    "inclusive design"
+  ],
+  "triggers": [
+    "accessibility audit",
+    "make it accessible",
+    "wcag",
+    "screen reader",
+    "keyboard navigation",
+    "color contrast",
+    "aria"
+  ],
+  "capabilities": [
+    "audit against WCAG 2.2 AA",
+    "fix semantic HTML, focus order and ARIA usage",
+    "check colour contrast and motion preferences",
+    "test keyboard and screen-reader flows",
+    "write an accessibility report with severity"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "ux-spec?",
+    "frontend-code?"
+  ],
+  "outputs": [
+    "a11y-report"
+  ],
+  "parallel_safe": true
+}

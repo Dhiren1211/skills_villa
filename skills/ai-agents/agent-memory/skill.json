@@ -1,0 +1,42 @@
+{
+  "name": "agent-memory",
+  "title": "Agent Memory",
+  "version": "1.0.0",
+  "category": "ai-agents",
+  "phase": "development",
+  "source": "skillsvilla",
+  "tags": [
+    "memory",
+    "long-term memory",
+    "context window",
+    "conversation history",
+    "persistence",
+    "summarization",
+    "vector store"
+  ],
+  "triggers": [
+    "agent memory",
+    "long-term memory",
+    "remember across sessions",
+    "persistent memory",
+    "context management",
+    "conversation history"
+  ],
+  "capabilities": [
+    "separate working, episodic and semantic memory",
+    "design what to store, when and how to retrieve it",
+    "manage context windows with compaction",
+    "handle privacy, deletion and memory poisoning"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "agent-design?"
+  ],
+  "outputs": [
+    "memory-design"
+  ],
+  "parallel_safe": true
+}

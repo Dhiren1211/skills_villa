@@ -1,0 +1,45 @@
+{
+  "name": "api-design",
+  "title": "API Design",
+  "version": "1.0.0",
+  "category": "development",
+  "phase": "development",
+  "source": "skillsvilla",
+  "tags": [
+    "api",
+    "rest",
+    "graphql",
+    "openapi",
+    "endpoints",
+    "api contract",
+    "versioning",
+    "webhooks"
+  ],
+  "triggers": [
+    "design an api",
+    "api contract",
+    "openapi spec",
+    "rest api",
+    "graphql schema",
+    "api endpoints",
+    "public api"
+  ],
+  "capabilities": [
+    "model resources and endpoints",
+    "write an OpenAPI or GraphQL contract",
+    "define errors, pagination, versioning and auth",
+    "design webhooks and idempotency"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "requirements?",
+    "data-model?"
+  ],
+  "outputs": [
+    "api-contract"
+  ],
+  "parallel_safe": true
+}

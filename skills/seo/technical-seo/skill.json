@@ -1,0 +1,48 @@
+{
+  "name": "technical-seo",
+  "title": "Technical SEO",
+  "version": "1.0.0",
+  "category": "seo",
+  "phase": "optimization",
+  "source": "skillsvilla",
+  "tags": [
+    "seo",
+    "technical seo",
+    "crawlability",
+    "indexing",
+    "core web vitals",
+    "sitemap",
+    "robots.txt",
+    "structured data",
+    "site speed",
+    "search performance"
+  ],
+  "triggers": [
+    "seo audit",
+    "technical seo",
+    "crawl errors",
+    "indexing issues",
+    "site speed",
+    "structured data",
+    "sitemap",
+    "organic search"
+  ],
+  "capabilities": [
+    "audit crawlability, indexability and canonicalization",
+    "check Core Web Vitals and rendering",
+    "validate sitemaps, robots.txt and structured data",
+    "prioritize technical fixes by impact"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "site-access?",
+    "frontend-code?"
+  ],
+  "outputs": [
+    "technical-seo-report"
+  ],
+  "parallel_safe": true
+}

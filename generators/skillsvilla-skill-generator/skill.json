@@ -1,0 +1,18 @@
+{
+  "name": "skillsvilla-skill-generator",
+  "title": "SkillsVilla Skill Generator",
+  "version": "0.1.0",
+  "category": "orchestration",
+  "phase": "orchestration",
+  "source": "skillsvilla",
+  "tags": ["skill authoring", "skill creation", "agent skills", "SKILL.md"],
+  "triggers": ["create a skill", "new skill", "generate a skill", "write a SKILL.md", "missing skill"],
+  "capabilities": ["check for existing equivalent skills", "define skill boundaries and triggers", "write Agent Skills compliant SKILL.md", "write routing metadata", "test routing and execution of a new skill", "register the skill in the catalog"],
+  "depends_on": [],
+  "recommends": ["skillsvilla-orchestrator"],
+  "conflicts": [],
+  "tools_required": ["file-read", "file-write", "shell (optional)", "web-search (optional, for domain research)"],
+  "inputs": [],
+  "outputs": ["new-skill"],
+  "parallel_safe": false
+}

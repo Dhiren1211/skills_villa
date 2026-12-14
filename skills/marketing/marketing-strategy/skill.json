@@ -1,0 +1,46 @@
+{
+  "name": "marketing-strategy",
+  "title": "Marketing Strategy",
+  "version": "1.0.0",
+  "category": "marketing",
+  "phase": "strategy",
+  "source": "skillsvilla",
+  "tags": [
+    "marketing strategy",
+    "positioning",
+    "go to market",
+    "gtm",
+    "launch",
+    "messaging",
+    "campaign",
+    "channels"
+  ],
+  "triggers": [
+    "marketing strategy",
+    "go to market",
+    "gtm plan",
+    "positioning",
+    "launch campaign",
+    "marketing plan",
+    "messaging"
+  ],
+  "capabilities": [
+    "position the product against alternatives",
+    "build a messaging hierarchy",
+    "choose channels and budget allocation",
+    "plan a launch campaign with goals and KPIs"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "product-brief?",
+    "audience-profile?"
+  ],
+  "outputs": [
+    "marketing-plan",
+    "positioning"
+  ],
+  "parallel_safe": true
+}

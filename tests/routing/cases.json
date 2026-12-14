@@ -1,0 +1,227 @@
+{
+  "$comment": "Routing test cases. `exact`: selected skills must equal this set. `include`/`exclude`: subset checks. `mode`: expected plan mode. `workflow`: expected matched workflow ids (exact set). Add cases here when adding skills or workflows.",
+  "cases": [
+    {
+      "id": "A-ui-design",
+      "query": "Design a premium SaaS dashboard.",
+      "mode": "composed",
+      "workflow": [
+        "ui-design"
+      ],
+      "exact": [
+        "ui-ux-design",
+        "design-system",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "B-seo",
+      "query": "Audit my website and improve organic search performance.",
+      "mode": "composed",
+      "workflow": [
+        "seo-audit"
+      ],
+      "exact": [
+        "technical-seo",
+        "on-page-seo",
+        "keyword-research",
+        "seo-content"
+      ]
+    },
+    {
+      "id": "C-full-stack",
+      "query": "Build a task management application.",
+      "mode": "composed",
+      "workflow": [
+        "full-stack-application"
+      ],
+      "exact": [
+        "product-planning",
+        "ui-ux-design",
+        "frontend-development",
+        "backend-development",
+        "database-design",
+        "testing-strategy"
+      ]
+    },
+    {
+      "id": "D-ai-agent",
+      "query": "Build an autonomous AI agent with memory and external tools.",
+      "mode": "composed",
+      "workflow": [
+        "ai-agent-development"
+      ],
+      "exact": [
+        "agent-architecture",
+        "tool-calling",
+        "agent-memory",
+        "mcp-server-development",
+        "agent-evaluation"
+      ]
+    },
+    {
+      "id": "E-research",
+      "query": "Research the latest developments in AI agents.",
+      "mode": "composed",
+      "workflow": [
+        "research"
+      ],
+      "exact": [
+        "research-planning",
+        "web-discovery",
+        "source-verification",
+        "research-synthesis"
+      ]
+    },
+    {
+      "id": "F-marketing",
+      "query": "Create a launch campaign for my SaaS product.",
+      "mode": "composed",
+      "workflow": [
+        "product-launch"
+      ],
+      "exact": [
+        "marketing-strategy",
+        "audience-research",
+        "copywriting",
+        "keyword-research",
+        "growth-marketing"
+      ]
+    },
+    {
+      "id": "G-simple",
+      "query": "Explain what an API is.",
+      "mode": "direct",
+      "exact": []
+    },
+    {
+      "id": "H-missing",
+      "query": "Create an advanced WebGPU shader pipeline.",
+      "mode": "missing",
+      "exact": [],
+      "uncovered_include": [
+        "webgpu",
+        "shader"
+      ]
+    },
+    {
+      "id": "landing-page",
+      "query": "Build a modern SaaS landing page.",
+      "mode": "composed",
+      "workflow": [
+        "website-development"
+      ],
+      "exact": [
+        "ui-ux-design",
+        "copywriting",
+        "frontend-development",
+        "accessibility",
+        "technical-seo",
+        "on-page-seo",
+        "testing-strategy"
+      ]
+    },
+    {
+      "id": "ecommerce-composition",
+      "query": "Create an e-commerce website with a beautiful interface, payment integration, and SEO.",
+      "mode": "composed",
+      "include": [
+        "product-planning",
+        "ui-ux-design",
+        "design-system",
+        "frontend-development",
+        "backend-development",
+        "database-design",
+        "technical-seo",
+        "security-review",
+        "testing-strategy"
+      ],
+      "exclude": [
+        "agent-architecture",
+        "api-design"
+      ]
+    },
+    {
+      "id": "single-copy",
+      "query": "Write a cold email for our product",
+      "mode": "single",
+      "exact": [
+        "copywriting"
+      ]
+    },
+    {
+      "id": "single-db",
+      "query": "Design the database schema and migrations for an invoicing system",
+      "include": [
+        "database-design"
+      ],
+      "exclude": [
+        "agent-architecture",
+        "copywriting"
+      ]
+    },
+    {
+      "id": "single-a11y",
+      "query": "Run an accessibility audit for WCAG on our signup form",
+      "include": [
+        "accessibility"
+      ],
+      "exclude": [
+        "technical-seo"
+      ]
+    },
+    {
+      "id": "rag",
+      "query": "Build a RAG chatbot over our product documentation",
+      "workflow": [
+        "ai-agent-development"
+      ],
+      "include": [
+        "agent-architecture",
+        "rag-implementation",
+        "agent-evaluation"
+      ],
+      "exclude": [
+        "full-stack-application",
+        "frontend-development"
+      ]
+    },
+    {
+      "id": "direct-how-does",
+      "query": "How does OAuth work?",
+      "mode": "direct",
+      "exact": []
+    },
+    {
+      "id": "not-direct-when-deliverable",
+      "query": "Explain and then implement a REST API for orders",
+      "exclude_mode": "direct"
+    },
+    {
+      "id": "fact-check",
+      "query": "Fact check the claims in this article and verify the sources",
+      "include": [
+        "source-verification"
+      ]
+    },
+    {
+      "id": "missing-pptx",
+      "query": "Turn this document into a PowerPoint deck",
+      "mode": "missing",
+      "external_include": [
+        "ppt-master:ppt-master"
+      ]
+    },
+    {
+      "id": "regression-mocks-not-design",
+      "query": "Write Dart unit tests with mocks for our Flutter app",
+      "include": [
+        "testing-strategy"
+      ],
+      "exclude": [
+        "ui-ux-design",
+        "ui-design"
+      ]
+    }
+  ]
+}

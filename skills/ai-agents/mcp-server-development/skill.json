@@ -1,0 +1,41 @@
+{
+  "name": "mcp-server-development",
+  "title": "MCP Server Development",
+  "version": "1.0.0",
+  "category": "ai-agents",
+  "phase": "development",
+  "source": "skillsvilla",
+  "tags": [
+    "mcp",
+    "model context protocol",
+    "mcp server",
+    "tools",
+    "resources",
+    "prompts",
+    "integration"
+  ],
+  "triggers": [
+    "mcp server",
+    "model context protocol",
+    "build an mcp",
+    "mcp tools",
+    "connect the agent to"
+  ],
+  "capabilities": [
+    "build MCP servers exposing tools, resources and prompts",
+    "choose stdio or streamable HTTP transport",
+    "secure servers with auth and least privilege",
+    "test servers with the MCP Inspector"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "tool-definitions?"
+  ],
+  "outputs": [
+    "mcp-server"
+  ],
+  "parallel_safe": true
+}

@@ -1,0 +1,37 @@
+{
+  "name": "skillsvilla",
+  "version": "0.1.0",
+  "description": "One home for every AI skill. One intelligence layer to use them all. Skill discovery, routing, composition and generation for AI coding agents.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "skillsvilla": "bin/skillsvilla.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "core",
+    "generators",
+    "skills",
+    "workflows",
+    "catalog",
+    "templates",
+    "integrations",
+    ".claude-plugin"
+  ],
+  "scripts": {
+    "test": "node --test tests/",
+    "validate": "node scripts/validate-skills.mjs",
+    "build-catalog": "node scripts/build-catalog.mjs",
+    "check-duplicates": "node scripts/check-duplicates.mjs",
+    "check": "node scripts/build-catalog.mjs --check && node scripts/validate-skills.mjs && node scripts/check-duplicates.mjs && node --test tests/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dhiren1211/Skills_Villa.git"
+  },
+  "keywords": ["agent-skills", "skills", "claude-code", "codex", "cursor", "ai-agents", "orchestration", "routing"]
+}

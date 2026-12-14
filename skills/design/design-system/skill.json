@@ -1,0 +1,61 @@
+{
+  "name": "design-system",
+  "title": "Design System",
+  "version": "1.0.0",
+  "category": "design",
+  "phase": "design",
+  "source": "skillsvilla",
+  "tags": [
+    "design tokens",
+    "design system",
+    "component library",
+    "typography",
+    "color palette",
+    "spacing",
+    "visual design",
+    "brand",
+    "premium",
+    "theming"
+  ],
+  "triggers": [
+    "design system",
+    "design tokens",
+    "component library",
+    "style guide",
+    "color palette",
+    "typography scale",
+    "visual identity",
+    "dark mode"
+  ],
+  "capabilities": [
+    "define color, type, spacing, radius, elevation and motion tokens",
+    "specify component variants and states",
+    "establish a premium, consistent visual language",
+    "map tokens onto an existing CSS framework",
+    "document usage rules"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [
+    {
+      "skill": "accessibility",
+      "topic": "brand colours that fail contrast requirements",
+      "resolution": "Contrast wins: keep the brand hue, adjust lightness until WCAG AA is met, and document the accessible variants as the tokens."
+    },
+    {
+      "skill": "frontend-development",
+      "topic": "new tokens versus the project's existing CSS framework",
+      "resolution": "Project constraints win: express the tokens through the existing framework configuration instead of introducing a parallel system."
+    }
+  ],
+  "tools_required": [],
+  "inputs": [
+    "ux-spec?",
+    "brand-guidelines?"
+  ],
+  "outputs": [
+    "design-tokens",
+    "component-specs"
+  ],
+  "parallel_safe": true
+}

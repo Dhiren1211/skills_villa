@@ -1,0 +1,49 @@
+{
+  "name": "seo-content",
+  "title": "SEO Content",
+  "version": "1.0.0",
+  "category": "seo",
+  "phase": "content",
+  "source": "skillsvilla",
+  "tags": [
+    "seo content",
+    "blog posts",
+    "content strategy",
+    "content brief",
+    "organic traffic",
+    "articles",
+    "content marketing"
+  ],
+  "triggers": [
+    "seo content",
+    "write a blog post",
+    "content brief",
+    "content strategy",
+    "organic traffic",
+    "seo article"
+  ],
+  "capabilities": [
+    "write content briefs from a keyword map",
+    "draft search-intent-matched articles",
+    "refresh decaying content",
+    "plan topic clusters and pillar pages"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [
+    {
+      "skill": "copywriting",
+      "topic": "keyword placement versus natural, benefit-led voice",
+      "resolution": "Place the primary keyword in the title tag, URL and one heading; keep visible headlines benefit-led. Never degrade readability for keyword density."
+    }
+  ],
+  "tools_required": [],
+  "inputs": [
+    "keyword-map?",
+    "audience-profile?"
+  ],
+  "outputs": [
+    "seo-content"
+  ],
+  "parallel_safe": true
+}

@@ -1,0 +1,46 @@
+{
+  "name": "security-review",
+  "title": "Security Review",
+  "version": "1.0.0",
+  "category": "security",
+  "phase": "validation",
+  "source": "skillsvilla",
+  "tags": [
+    "security",
+    "owasp",
+    "vulnerability",
+    "threat model",
+    "authentication",
+    "secrets",
+    "xss",
+    "sql injection",
+    "payments security"
+  ],
+  "triggers": [
+    "security review",
+    "security audit",
+    "threat model",
+    "owasp",
+    "check for vulnerabilities",
+    "secure the app"
+  ],
+  "capabilities": [
+    "threat-model data flows and trust boundaries",
+    "review code against the OWASP Top 10",
+    "check authn/authz, secrets handling and dependencies",
+    "report findings with severity and fixes"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "frontend-code?",
+    "backend-code?",
+    "api-contract?"
+  ],
+  "outputs": [
+    "security-report"
+  ],
+  "parallel_safe": true
+}

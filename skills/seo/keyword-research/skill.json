@@ -1,0 +1,43 @@
+{
+  "name": "keyword-research",
+  "title": "Keyword Research",
+  "version": "1.0.0",
+  "category": "seo",
+  "phase": "research",
+  "source": "skillsvilla",
+  "tags": [
+    "keywords",
+    "keyword research",
+    "search intent",
+    "seo strategy",
+    "topic clusters",
+    "search demand",
+    "serp"
+  ],
+  "triggers": [
+    "keyword research",
+    "find keywords",
+    "search intent",
+    "topic clusters",
+    "what should we rank for",
+    "keyword map"
+  ],
+  "capabilities": [
+    "identify keywords from seed topics and competitors",
+    "classify search intent",
+    "cluster keywords into topics and map them to pages",
+    "prioritize by relevance, demand and difficulty"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "product-brief?",
+    "audience-profile?"
+  ],
+  "outputs": [
+    "keyword-map"
+  ],
+  "parallel_safe": true
+}

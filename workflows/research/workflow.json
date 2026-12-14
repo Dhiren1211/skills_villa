@@ -1,0 +1,55 @@
+{
+  "id": "research",
+  "name": "Research report",
+  "description": "Investigate a topic and deliver a verified, cited synthesis. The subject of the research is a topic, not a build request, so this workflow is exclusive.",
+  "triggers": [
+    "^research|investigate|deep dive|study|survey",
+    "latest|recent + developments|trends|news|advances",
+    "research report|literature review|landscape analysis"
+  ],
+  "exclusive": true,
+  "subject": "topic",
+  "suppresses": [],
+  "phases": [
+    {
+      "name": "Planning",
+      "steps": [
+        {
+          "skill": "research-planning",
+          "required": true,
+          "reason": "Turn the topic into answerable questions, scope and dates."
+        }
+      ]
+    },
+    {
+      "name": "Discovery",
+      "steps": [
+        {
+          "skill": "web-discovery",
+          "required": true,
+          "reason": "Find primary and recent sources."
+        }
+      ]
+    },
+    {
+      "name": "Verification",
+      "steps": [
+        {
+          "skill": "source-verification",
+          "required": true,
+          "reason": "Trace and corroborate key claims."
+        }
+      ]
+    },
+    {
+      "name": "Synthesis",
+      "steps": [
+        {
+          "skill": "research-synthesis",
+          "required": true,
+          "reason": "Write the cited report with confidence levels."
+        }
+      ]
+    }
+  ]
+}

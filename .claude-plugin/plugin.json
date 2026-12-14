@@ -1,0 +1,11 @@
+{
+  "name": "skillsvilla",
+  "version": "0.1.0",
+  "description": "Skill discovery, routing and orchestration: the skillsvilla-orchestrator picks, loads and composes the right skills for a task; skillsvilla-skill-generator creates new skills when expertise is missing. Domain skills stay on disk and are read on demand.",
+  "author": { "name": "SkillsVilla contributors" },
+  "homepage": "https://github.com/Dhiren1211/Skills_Villa",
+  "repository": "https://github.com/Dhiren1211/Skills_Villa",
+  "license": "MIT",
+  "keywords": ["skills", "routing", "orchestration", "skill-generator"],
+  "skills": ["./core/", "./generators/"]
+}

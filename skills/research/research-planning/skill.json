@@ -1,0 +1,39 @@
+{
+  "name": "research-planning",
+  "title": "Research Planning",
+  "version": "1.0.0",
+  "category": "research",
+  "phase": "planning",
+  "source": "skillsvilla",
+  "tags": [
+    "research",
+    "research question",
+    "research plan",
+    "investigation",
+    "literature review",
+    "scope"
+  ],
+  "triggers": [
+    "research",
+    "investigate",
+    "look into",
+    "deep dive",
+    "research plan",
+    "literature review"
+  ],
+  "capabilities": [
+    "turn a vague topic into answerable research questions",
+    "define scope, time window and inclusion criteria",
+    "choose source types and search strategy",
+    "define what the final report must contain"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [],
+  "outputs": [
+    "research-plan"
+  ],
+  "parallel_safe": true
+}

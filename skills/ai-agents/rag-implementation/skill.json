@@ -1,0 +1,45 @@
+{
+  "name": "rag-implementation",
+  "title": "RAG Implementation",
+  "version": "1.0.0",
+  "category": "ai-agents",
+  "phase": "development",
+  "source": "skillsvilla",
+  "tags": [
+    "rag",
+    "retrieval augmented generation",
+    "embeddings",
+    "vector database",
+    "chunking",
+    "knowledge base",
+    "semantic search",
+    "reranking"
+  ],
+  "triggers": [
+    "rag",
+    "retrieval augmented generation",
+    "chat with documents",
+    "knowledge base",
+    "vector database",
+    "embeddings",
+    "semantic search"
+  ],
+  "capabilities": [
+    "design ingestion, chunking and metadata",
+    "choose embeddings, hybrid search and reranking",
+    "ground answers with citations",
+    "evaluate retrieval and answer quality"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "agent-design?",
+    "requirements?"
+  ],
+  "outputs": [
+    "rag-pipeline"
+  ],
+  "parallel_safe": true
+}

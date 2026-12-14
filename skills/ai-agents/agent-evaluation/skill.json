@@ -1,0 +1,44 @@
+{
+  "name": "agent-evaluation",
+  "title": "Agent Evaluation",
+  "version": "1.0.0",
+  "category": "ai-agents",
+  "phase": "validation",
+  "source": "skillsvilla",
+  "tags": [
+    "evals",
+    "evaluation",
+    "benchmark",
+    "llm as judge",
+    "test cases",
+    "regression",
+    "agent quality"
+  ],
+  "triggers": [
+    "evaluate the agent",
+    "agent evals",
+    "eval suite",
+    "llm as a judge",
+    "measure agent quality",
+    "benchmark"
+  ],
+  "capabilities": [
+    "define success criteria and metrics",
+    "build eval datasets from real tasks and edge cases",
+    "grade with code checks and calibrated LLM judges",
+    "track regressions across versions"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "agent-design?",
+    "tool-definitions?",
+    "memory-design?"
+  ],
+  "outputs": [
+    "eval-suite"
+  ],
+  "parallel_safe": true
+}

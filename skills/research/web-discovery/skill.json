@@ -1,0 +1,42 @@
+{
+  "name": "web-discovery",
+  "title": "Web Discovery",
+  "version": "1.0.0",
+  "category": "research",
+  "phase": "research",
+  "source": "skillsvilla",
+  "tags": [
+    "web search",
+    "source discovery",
+    "news",
+    "latest developments",
+    "search queries",
+    "primary sources"
+  ],
+  "triggers": [
+    "search the web",
+    "find sources",
+    "latest developments",
+    "recent news",
+    "what is new in"
+  ],
+  "capabilities": [
+    "design search queries from a research plan",
+    "find primary and authoritative sources",
+    "capture recent developments within a time window",
+    "log sources with dates and URLs"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [
+    "web-search or browser"
+  ],
+  "inputs": [
+    "research-plan?"
+  ],
+  "outputs": [
+    "source-list"
+  ],
+  "parallel_safe": true
+}

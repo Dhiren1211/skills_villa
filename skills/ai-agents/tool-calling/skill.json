@@ -1,0 +1,42 @@
+{
+  "name": "tool-calling",
+  "title": "Tool Calling",
+  "version": "1.0.0",
+  "category": "ai-agents",
+  "phase": "development",
+  "source": "skillsvilla",
+  "tags": [
+    "tool calling",
+    "function calling",
+    "tools",
+    "external tools",
+    "json schema",
+    "api integration",
+    "actions"
+  ],
+  "triggers": [
+    "tool calling",
+    "function calling",
+    "give the agent tools",
+    "external tools",
+    "tool definitions",
+    "tool use"
+  ],
+  "capabilities": [
+    "design tool interfaces with precise JSON schemas",
+    "write tool descriptions models use correctly",
+    "handle tool errors, retries and timeouts",
+    "gate dangerous tools behind confirmation"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "agent-design?"
+  ],
+  "outputs": [
+    "tool-definitions"
+  ],
+  "parallel_safe": true
+}

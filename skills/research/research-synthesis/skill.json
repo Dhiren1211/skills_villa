@@ -1,0 +1,40 @@
+{
+  "name": "research-synthesis",
+  "title": "Research Synthesis",
+  "version": "1.0.0",
+  "category": "research",
+  "phase": "content",
+  "source": "skillsvilla",
+  "tags": [
+    "research report",
+    "synthesis",
+    "summary",
+    "findings",
+    "analysis",
+    "briefing"
+  ],
+  "triggers": [
+    "write a research report",
+    "synthesize the findings",
+    "summarize the research",
+    "briefing document",
+    "state of the art"
+  ],
+  "capabilities": [
+    "organize findings into themes",
+    "weigh evidence and state confidence",
+    "write cited reports and executive summaries",
+    "separate facts, interpretation and open questions"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "verified-sources"
+  ],
+  "outputs": [
+    "research-report"
+  ],
+  "parallel_safe": true
+}

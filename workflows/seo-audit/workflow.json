@@ -1,0 +1,51 @@
+{
+  "id": "seo-audit",
+  "name": "SEO audit and improvement",
+  "description": "Diagnose and improve organic search performance: technical health, keyword targeting, page optimization and content.",
+  "triggers": [
+    "audit|improve|optimize|increase|boost|fix|grow|review|analyze + seo|organic|search ranking|ranking|search traffic|search performance|search visibility|google",
+    "seo audit|seo strategy|seo plan"
+  ],
+  "suppresses": [],
+  "phases": [
+    {
+      "name": "Research",
+      "steps": [
+        {
+          "skill": "technical-seo",
+          "required": true,
+          "reason": "Technical health first: content cannot rank if it cannot be crawled and indexed."
+        },
+        {
+          "skill": "keyword-research",
+          "required": true,
+          "reason": "Know which queries matter and which page should win each."
+        }
+      ]
+    },
+    {
+      "name": "Optimization",
+      "steps": [
+        {
+          "skill": "on-page-seo",
+          "required": true,
+          "reason": "Align existing pages with their target queries."
+        },
+        {
+          "skill": "seo-content",
+          "required": false,
+          "when": [
+            "content",
+            "organic",
+            "traffic",
+            "blog",
+            "performance",
+            "grow",
+            "articles"
+          ],
+          "reason": "New or refreshed content to capture organic demand."
+        }
+      ]
+    }
+  ]
+}

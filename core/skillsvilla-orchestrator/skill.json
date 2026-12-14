@@ -1,0 +1,18 @@
+{
+  "name": "skillsvilla-orchestrator",
+  "title": "SkillsVilla Orchestrator",
+  "version": "0.1.0",
+  "category": "orchestration",
+  "phase": "orchestration",
+  "source": "skillsvilla",
+  "tags": ["routing", "orchestration", "skill discovery", "planning", "composition"],
+  "triggers": ["which skills should I use", "use the right skills", "plan this task", "orchestrate"],
+  "capabilities": ["discover skills from catalog metadata", "check installation status", "plan multi-skill execution", "resolve skill conflicts", "validate deliverables against skill checklists", "detect missing expertise"],
+  "depends_on": [],
+  "recommends": ["skillsvilla-skill-generator"],
+  "conflicts": [],
+  "tools_required": ["file-read", "shell (optional, for the planner CLI)"],
+  "inputs": [],
+  "outputs": ["skill-plan", "skill-report"],
+  "parallel_safe": false
+}

@@ -1,0 +1,52 @@
+{
+  "name": "copywriting",
+  "title": "Copywriting",
+  "version": "1.0.0",
+  "category": "marketing",
+  "phase": "content",
+  "source": "skillsvilla",
+  "tags": [
+    "copywriting",
+    "copy",
+    "headlines",
+    "landing page copy",
+    "email",
+    "ad copy",
+    "cta",
+    "conversion"
+  ],
+  "triggers": [
+    "write copy",
+    "landing page copy",
+    "write headlines",
+    "email copy",
+    "ad copy",
+    "cold email",
+    "product description"
+  ],
+  "capabilities": [
+    "write benefit-led headlines and CTAs",
+    "write landing page, email and ad copy",
+    "use voice-of-customer language",
+    "produce variants for testing"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [
+    {
+      "skill": "growth-marketing",
+      "topic": "urgency and scarcity tactics",
+      "resolution": "Use urgency or scarcity only when it is true (real deadline, real limit). Honesty and consumer-protection rules outrank conversion tactics."
+    }
+  ],
+  "tools_required": [],
+  "inputs": [
+    "positioning?",
+    "audience-profile?",
+    "keyword-map?"
+  ],
+  "outputs": [
+    "copy"
+  ],
+  "parallel_safe": true
+}

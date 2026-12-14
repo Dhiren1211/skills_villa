@@ -1,0 +1,52 @@
+{
+  "name": "ui-ux-design",
+  "title": "UI/UX Design",
+  "version": "1.0.0",
+  "category": "design",
+  "phase": "design",
+  "source": "skillsvilla",
+  "tags": [
+    "ui",
+    "ux",
+    "user interface",
+    "user experience",
+    "wireframe",
+    "layout",
+    "dashboard",
+    "interaction design",
+    "information architecture",
+    "saas"
+  ],
+  "triggers": [
+    "design a dashboard",
+    "design the ui",
+    "user interface",
+    "ux design",
+    "wireframe",
+    "design a screen",
+    "redesign the page",
+    "user flow",
+    "design a landing page"
+  ],
+  "capabilities": [
+    "map user goals to screens and flows",
+    "define information architecture and navigation",
+    "specify layouts, states and interactions",
+    "design dashboards and data-dense views",
+    "produce a UX spec developers can build from"
+  ],
+  "depends_on": [],
+  "recommends": [
+    "design-system",
+    "accessibility"
+  ],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "requirements?"
+  ],
+  "outputs": [
+    "ux-spec"
+  ],
+  "parallel_safe": true
+}

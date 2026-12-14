@@ -1,0 +1,48 @@
+{
+  "name": "backend-development",
+  "title": "Backend Development",
+  "version": "1.0.0",
+  "category": "development",
+  "phase": "development",
+  "source": "skillsvilla",
+  "tags": [
+    "backend",
+    "server",
+    "api implementation",
+    "node",
+    "python",
+    "authentication",
+    "business logic",
+    "payments",
+    "integration"
+  ],
+  "triggers": [
+    "build the backend",
+    "server side",
+    "implement the api",
+    "authentication",
+    "payment integration",
+    "background jobs",
+    "webhooks"
+  ],
+  "capabilities": [
+    "implement API endpoints and business logic",
+    "add authentication and authorization",
+    "integrate payments and third-party services",
+    "handle errors, validation and logging",
+    "run background jobs and webhooks safely"
+  ],
+  "depends_on": [],
+  "recommends": [],
+  "conflicts": [],
+  "tools_required": [],
+  "inputs": [
+    "requirements?",
+    "api-contract?",
+    "data-model?"
+  ],
+  "outputs": [
+    "backend-code"
+  ],
+  "parallel_safe": true
+}
